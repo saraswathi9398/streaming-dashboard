@@ -1,7 +1,11 @@
-const config = {
+import type { Config } from "tailwindcss";
+
+const config: Config = {
   plugins: {
-    "@tailwindcss/postcss": {},
+    tailwindcss: {},
+    autoprefixer: {},
   },
 };
 
 export default config;
+
